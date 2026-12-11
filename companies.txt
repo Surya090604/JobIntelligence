@@ -1,0 +1,3 @@
+# Companies whose own careers pages are checked every morning for remote Teamcenter / PLM contract roles.
+# One per line: Company name | careers page URL (the URL is optional; it is looked up if missing).
+Applied CAx | https://www.appliedcax.com/careers/
